@@ -31,6 +31,11 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
+This section mirrors the QuantFund AI constitution; all initial design
+decisions should align with core principles such as **security &
+compliance**, **data privacy & integrity**, **ML transparency &
+auditability**, **test‑first development**, and **scalability/performance**.
+
 [Gates determined based on constitution file]
 
 ## Project Structure

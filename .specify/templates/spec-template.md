@@ -79,7 +79,9 @@
 
 <!--
   ACTION REQUIRED: The content in this section represents placeholders.
-  Fill them out with the right functional requirements.
+  Fill them out with the right functional requirements. Ensure each
+  requirement is traceable to one or more QuantFund AI constitution principles
+  (security, privacy, model transparency, testing discipline, observability).
 -->
 
 ### Functional Requirements
